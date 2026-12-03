@@ -80,8 +80,10 @@ else, or loading it fails with `Error::Owner` or `Error::Permissive`; `chmod 600
 Files keystore writes are owner-only already. Other platforms have no owner or mode check.
 
 A `touch-id` lock opens only on the Mac that made it, and only while the same fingers are enrolled.
-Anywhere else, keystore reads and keeps the lock and opens the file with another one. When two files
-have `touch-id` locks made on one Mac with the same fingers, anyone who holds both can see that.
+Anywhere else, keystore reads and keeps the lock and opens the file with another one. On a copied file, a
+`touch-id` lock rests on P-256 and a passphrase lock does not. With both, whichever is broken first opens
+it. When two files have `touch-id` locks made on one Mac with the same fingers, anyone who holds both can
+see that.
 
 ## Format
 
