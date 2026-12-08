@@ -329,7 +329,7 @@ LAYERS='
 lib keystore  | keystore     |
 lib nauthy    | nauthy       |
 lib quirk     | quirk        |
-lib bifrost   | bifrost      | quirk
+lib bifrost   | bifrost      |
 lib tightbeam | tightbeam    | bifrost keystore nauthy
 lib services  | sshh         | bifrost nauthy tightbeam
 app swoosh    | swoosh sheer | bifrost keystore nauthy services tightbeam

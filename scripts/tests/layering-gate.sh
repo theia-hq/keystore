@@ -25,7 +25,7 @@ expected_above() {
   case "$1" in
     1) echo "5 6 7 8" ;;
     2) echo "5 6 7 8" ;;
-    3) echo "4 5 6 7 8" ;;
+    3) echo "" ;;
     4) echo "5 6 7 8" ;;
     5) echo "6 7 8" ;;
     6) echo "7 8" ;;
